@@ -10,4 +10,15 @@
 - Analyzed EV brand, price, range data
 - Built interactive KPI dashboard
 
+  ## 3. Student Performance Analysis
+
+-Tool: Python, Pandas, Matplotlib
+
+- Analyzed 1000 student records
+- Checked data quality and missing values
+- Created Total Score KPI
+- Compared performance by gender
+- Analyzed impact of test preparation courses
+- Built visualization using Matplotlib
+
 **Made by: Palak Upadhyay**
